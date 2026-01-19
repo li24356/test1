@@ -1,0 +1,5 @@
+#忽略的训练数据
+fault_seg_dataset/
+fault_seg_dataset1/
+fault_seg_dataset2/
+fault_seg_dataset3/
